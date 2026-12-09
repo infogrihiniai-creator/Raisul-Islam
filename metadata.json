@@ -1,0 +1,6 @@
+{
+  "name": "Reverse Clock — উল্টো ঘড়ি",
+  "description": "An aesthetic dark horological reverse clock where time continuously flows backward across Digital, Counter-Clockwise Analog, and Musical Visualizer modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
